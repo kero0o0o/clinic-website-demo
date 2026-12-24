@@ -2,7 +2,7 @@
 
 A dental clinic website with services, prices, doctors and a 3-step online booking flow.
 
-**Live demo:** https://kero0o0o.github.io/clinic-website-demo/
+**Live demo:** https://kero0o0o.github.io/clinic-website-demo/ (English version: https://kero0o0o.github.io/clinic-website-demo/?lang=en)
 
 ![cover](cover.png)
 

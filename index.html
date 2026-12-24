@@ -176,6 +176,7 @@ pickT.onclick=e=>{const b=e.target.closest('[data-t2]');if(b&&!b.disabled){S.t=b
 f.onsubmit=e=>{e.preventDefault();if(!S.t){ok.style.display='block';ok.style.background='#FEF3C7';ok.style.color='#92400E';ok.textContent=lang=="ar"?"اختار الساعة الأول من الخطوة ٣.":"Please pick a time in step 3 first.";return}ok.style.cssText='display:block';ok.textContent=lang=="ar"?`تم حجز موعدك يا ${f.n.value} ✓ ${tf(S.t)} — هتوصلك رسالة تأكيد. (موقع تجريبي، مفيش رسالة فعلية)`:`You're booked, ${f.n.value} ✓ ${tf(S.t)} — a confirmation message will follow. (Demo site, no message is sent)`};
 document.getElementById('lang').onclick=()=>{lang=lang=="ar"?"en":"ar";document.documentElement.lang=lang;document.documentElement.dir=lang=="ar"?"rtl":"ltr";document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=T[lang][e.dataset.t]);document.querySelectorAll('[data-ph]').forEach(e=>e.placeholder=T[lang][e.dataset.ph]);document.getElementById('lang').textContent=lang=="ar"?"English":"العربية";render()};
 render();
+if(new URLSearchParams(location.search).get('lang')=='en')document.getElementById('lang').click();
 </script>
 </body>
 </html>
